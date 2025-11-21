@@ -2,7 +2,9 @@ WidowX_model_based_control
 ==========================
 ## Demo video
 
-<video src="sim_video.mp4" controls width="640">Your browser does not support the video tag. <a href="sim_video.mp4">Download the video</a>.</video>
+[![Demo: real-time trajectory controller](sim_video.gif)](sim_video.mp4)
+
+If the GIF doesn't render, open or download the MP4: [sim_video.mp4](sim_video.mp4)
 
 ==========================
 
